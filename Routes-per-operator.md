@@ -21,10 +21,10 @@ operator {
 | Name  | Type  | Description  |
 |---|---|---|
 | operator  | String  | The name of the operator (such as GVB) |
-| lineIdentifier | String | The linecode and direction to separate two directions in one line|
+| lineIdentifier | String | The linecode/direction to separate two directions in one line|
 | lineCode  | String  | The code for the specific line as given by the operator|
-| lineName | String | The name  | 
-| destinationName | String |  |
+| lineName | String | The full name of the line (f.e. Muiderpoort - Amstelstation) | 
+| destinationName | String | The final destination of the line (f.e. Muiderpoort) |
 | direction| Int | The direction is given in 1 or 2 for outward or inward journey |
 | transportType | String  | The type of the vehicle (tram/bus/metro/train)  |
 | stops | Array  | All the stops the vehicle picks up passengers  |
