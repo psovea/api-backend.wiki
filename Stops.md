@@ -1,4 +1,4 @@
-The data for the stops is structured as follows:
+The data for the stops is structured in a JSON object as follows and send to the static (aws) database.
 
 ```
 StopId {
