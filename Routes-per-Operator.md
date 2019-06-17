@@ -1,4 +1,5 @@
-The data for the routes per operator is structured as follows:
+
+The data for the routes per operator is structured in a JSON object as follows and send to the static (aws) database.
 
 ```
 operator {
