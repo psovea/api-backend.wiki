@@ -25,4 +25,4 @@ StopId {
 | wheelchair | boolean | gives true if wheelchair accessible and false if not |
 | visual | boolean | gives true if accessible for visual impaired and false if not |
 
-Stop objects will get a district added on the database side of the API data before being added to the database. 
+Stop objects will get a district (stadsdeel) added on the database side of the API data before being added to the database. 
