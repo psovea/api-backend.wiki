@@ -1,5 +1,7 @@
 Welcome to the api-backend wiki!
 
+This repository is not very much in use anymore, but we have decided to keep it alive to show our progress. Most of the functionality of this repository has been moved to our [db-server repo](https://github.com/psovea/db-server).
+
 Data is being processed from two different API's and sent to two different databases.
 
 ## STATIC 
